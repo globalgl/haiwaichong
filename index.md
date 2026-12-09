@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ANTNUM 蚂蚁数字 | 海外跨境充值实用教程与安全直充指南（台/港/新/马华人专区）</title>
+    <title>AntNum | 海外跨境充值实用教程与安全直充指南（台/港/新/马华人专区）</title>
     <meta name="description" content="海外跨境充值实用教程合集，包含抖音、小红书、虎牙、第五人格、Apple礼品卡、Bigo Live、燕云十六声等国服App与游戏储值完整攻略，适配台湾、香港、新加坡、马来西亚各地华人。">
-    <meta name="keywords" content="海外充值, 抖音充值, 小红书充值, 第五人格储值, 燕云十六声充值, Bigo Live充值, Apple礼品卡, ANTNUM蚂蚁数字, 台湾海外充值, 香港充值, 新加坡充值, 马来西亚充值">
+    <meta name="keywords" content="海外充值, 抖音充值, 小红书充值, 第五人格储值, 燕云十六声充值, Bigo Live充值, Apple礼品卡, AntNum, 台湾海外充值, 香港充值, 新加坡充值, 马来西亚充值">
     <style>
         :root {
             --primary: #ea580c;
@@ -253,13 +253,13 @@
     <!-- 顶部导航 -->
     <header>
         <div class="container nav-inner">
-            <a href="#" class="brand">ANTNUM <span>蚂蚁数字 · 海外充值指南</span></a>
+            <a href="#" class="brand">ANTNUM <span>AntNum · 海外充值指南</span></a>
             <nav class="nav-links">
                 <a href="#categories">热门储值</a>
                 <a href="#guides">实战攻略</a>
                 <a href="#safety">防骗指南</a>
-                <!-- 提示：请将下方 href 替换为你 ANTNUM 蚂蚁数字平台的实际官网域名 -->
-                <a href="https://www.antnum.com" target="_blank" rel="noopener" class="btn-nav">进入蚂蚁数字官网 &rarr;</a>
+                <!-- 提示：请将下方 href 替换为你 ANTNUM 充值平台的实际官网域名 -->
+                <a href="https://www.antnum.com" target="_blank" rel="noopener" class="btn-nav">进入蚂蚁充值官网 &rarr;</a>
             </nav>
         </div>
     </header>
@@ -276,7 +276,7 @@
             <h1>海外跨境充值实用教程与安全直充指南</h1>
             <p>专为海外华人、留学生及国际玩家整理的国服 App 与热门游戏储值攻略合集。涵盖抖音、小红书、虎牙、第五人格、燕云十六声、Bigo Live 及 Apple 礼品卡安全直充操作与优惠活动。</p>
             <div class="hero-actions">
-                <a href="https://www.antnum.com" target="_blank" rel="noopener" class="btn-main">前往 ANTNUM 蚂蚁数字直充</a>
+                <a href="https://www.antnum.com" target="_blank" rel="noopener" class="btn-main">前往 ANTNUM 蚂蚁充值直充</a>
                 <a href="#guides" class="btn-sub">查看最新储值教程</a>
             </div>
         </div>
