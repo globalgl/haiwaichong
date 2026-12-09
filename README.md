@@ -1,2 +1,2 @@
 # haiwaichong
-[海外跨境充值](https://www.antnum.com/)实用教程合集，包含[抖音](https://www.antnum.com/goods/info/douyin)、小红书、虎牙、第五人格、Apple 礼品卡、Bigo Live、燕云十六声等国服 App 与游戏储值完整攻略，分享 ANTNUM 蚂蚁数字平台安全直充操作、优惠活动、海外用户防骗避坑指南，适配台湾、香港、新加坡、马来西亚各地华人。
+[海外跨境充值](https://www.antnum.com/)实用教程合集，包含[抖音](https://www.antnum.com/goods/info/douyin)、小红书、虎牙、第五人格、Apple 礼品卡、Bigo Live、燕云十六声等国服 App 与游戏储值完整攻略，分享 ANTNUM 蚂蚁充值平台安全直充操作、优惠活动、海外用户防骗避坑指南，适配台湾、香港、新加坡、马来西亚各地华人。
