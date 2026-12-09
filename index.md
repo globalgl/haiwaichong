@@ -2,6 +2,7 @@
 <html lang="zh-Hant">
 <head>
     <meta charset="UTF-8">
+    <meta name="google-site-verification" content="_zsrcf7M_zbz4Mc4hDnbT5IEMNXW-gzPMzzvQfQ_6_M" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AntNum | 海外跨境充值实用教程与安全直充指南（台/港/新/马华人专区）</title>
     <meta name="description" content="海外跨境充值实用教程合集，包含抖音、小红书、虎牙、第五人格、Apple礼品卡、Bigo Live、燕云十六声等国服App与游戏储值完整攻略，适配台湾、香港、新加坡、马来西亚各地华人。">
