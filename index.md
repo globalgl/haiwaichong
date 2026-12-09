@@ -342,12 +342,15 @@
             </div>
             <div class="post-list">
            <!-- 文章 1 -->
-                <article class="post-card" onclick="showPost('p2')">
-                    <div class="post-meta"><span class="post-cat">直播社交</span>2026-12-06 · 抖音 / 小红书 / 虎牙 / Bigo Live</div>
-                    <h3>AntNum抖音充值实测：海外给抖币充值的真实体验</h3>
-                    <p>人在海外想给抖音账号充值抖币，没有国内支付渠道该怎么操作？本文实测 AntNum 抖音充值流程，讲解下单、到账时效以及充值前后需要留意的风险事项…</p>
-                    <span class="antnum-douyin-review.html">点击阅读全文 &rarr;</span>
-                </article>
+                <article class="post-card">
+  <div class="post-meta">
+    <span class="post-cat">直播社交</span>
+    <span>2026-12-06 · 抖音 / 小红书 / 虎牙 / Bigo Live</span>
+  </div>
+  <h3>AntNum抖音充值实测：海外给抖币充值的真实体验</h3>
+  <p>人在海外想给抖音账号充值抖币，没有国内支付渠道该怎么操作？本文实测 AntNum 抖音充值流程，讲解下单、到账时效以及充值前需要留意的安全事项。</p>
+  <a class="read-more" href="antnum-douyin-review.html">点击阅读全文 &rarr;</a>
+</article>
 
                 <!-- 文章 2 -->
                 <article class="post-card" onclick="showPost('p2')">
