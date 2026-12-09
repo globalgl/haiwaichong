@@ -352,7 +352,7 @@
                 <article class="post-card" onclick="showPost('p2')">
                     <div class="post-meta"><span class="post-cat">直播社交</span>2026-12-06 · 抖音 / 小红书 / 虎牙 / Bigo Live</div>
                     <h3>海外充值抖音抖币、小红书薯币及 Bigo Live 钻石省钱避坑指南</h3>
-                    <p>海外直接用 Apple 内购充值往往汇率极高且容易触发风控提示“无法完成购买”。教你如何通过 ANTNUM 蚂蚁数字官方直充通道享受更高比例与秒到账体验...</p>
+                    <p>海外直接用 Apple 内购充值往往汇率极高且容易触发风控提示“无法完成购买”。教你如何通过 AntNum 官方直充通道享受更高比例与秒到账体验...</p>
                     <span class="post-link">点击阅读全文 &rarr;</span>
                 </article>
 
@@ -385,7 +385,7 @@
                 </div>
                 <div class="trust-box">
                     <h4>3. 认准 24 小时自动发货与正规售后</h4>
-                    <p>选择像 <strong>ANTNUM 蚂蚁数字</strong> 这类支持多国本地支付通道、订单实时追踪与全天候客服响应的成熟平台。</p>
+                    <p>选择像 <strong>ANTNUM 蚂蚁充值</strong> 这类支持多国本地支付通道、订单实时追踪与全天候客服响应的成熟平台。</p>
                 </div>
             </div>
         </div>
@@ -394,7 +394,7 @@
     <!-- 页脚 -->
     <footer>
         <div class="container">
-            <p>&copy; 2026 ANTNUM 蚂蚁数字海外充值指南 · 适配台湾、香港、新加坡、马来西亚各地华人 · <a href="https://www.antnum.com" target="_blank" rel="noopener">访问蚂蚁数字官网</a></p>
+            <p>&copy; 2026 ANTNUM 蚂蚁充值海外充值指南 · 适配台湾、香港、新加坡、马来西亚各地华人 · <a href="https://www.antnum.com" target="_blank" rel="noopener">访问蚂蚁充值官网</a></p>
         </div>
     </footer>
 
@@ -413,12 +413,12 @@
                 <p>许多身处台湾、香港、新加坡、马来西亚及欧美的华人玩家，在游玩国服《燕云十六声》或《第五人格》时，常因为没有中国大陆实名微信或支付宝而无法直接充值。</p>
                 <h4>一、为什么不建议找个人代充？</h4>
                 <p>网易系游戏对第三方异常支付风控极为严格，私人代充一旦涉及“黑卡”或恶意退款，轻则扣除双倍点券/回声（变负数），重则直接永久封号。</p>
-                <h4>二、安全官方直充步骤（以 ANTNUM 蚂蚁数字为例）：</h4>
+                <h4>二、安全官方直充步骤（以 ANTNUM 为例）：</h4>
                 <p>1. <strong>获取角色信息：</strong>打开游戏个人主页，复制您的角色数字 ID（注意区分官服与渠道服，例如第五人格需确认 iOS 或安卓官服）。</p>
-                <p>2. <strong>选择对应面额与支付方式：</strong>进入 ANTNUM 蚂蚁数字平台搜索对应游戏，支持台币、港币、新币、马币及国际信用卡直接结算。</p>
+                <p>2. <strong>选择对应面额与支付方式：</strong>进入 ANTNUM 充值平台搜索对应游戏，支持台币、港币、新币、马币及国际信用卡直接结算。</p>
                 <p>3. <strong>系统自动直充到账：</strong>提交订单后无需提供密码，系统将在 1~3 分钟内自动将长鸣珠/回声充入您的游戏邮箱或账户余额中。</p>
                 <div class="article-cta">
-                    <strong>直充入口参考：</strong><a href="https://www.antnum.com" target="_blank" style="color:#ea580c;font-weight:700;">点击前往 ANTNUM 蚂蚁数字查看最新游戏储值优惠 &rarr;</a>
+                    <strong>直充入口参考：</strong><a href="https://www.antnum.com" target="_blank" style="color:#ea580c;font-weight:700;">点击前往 ANTNUM 查看最新游戏储值优惠 &rarr;</a>
                 </div>
             `,
             p2: `
@@ -428,7 +428,7 @@
                 <p>1. <strong>抖音 / 虎牙充值：</strong>只需在订单页填写您的抖音号（或虎牙号）并核对头像昵称，即可享受接近官方原价的直充汇率，支持台湾超商、香港 FPS、大马 TNG 等方式。</p>
                 <p>2. <strong>小红书薯币 / Bigo Live 钻石：</strong>同样支持纯 ID 直充，全天候自动化发单，直播刷礼物不卡顿、不延迟。</p>
                 <div class="article-cta">
-                    <strong>立即体验：</strong><a href="https://www.antnum.com" target="_blank" style="color:#ea580c;font-weight:700;">前往 ANTNUM 蚂蚁数字直播社交充值专区 &rarr;</a>
+                    <strong>立即体验：</strong><a href="https://www.antnum.com" target="_blank" style="color:#ea580c;font-weight:700;">前往 ANTNUM 直播社交充值专区 &rarr;</a>
                 </div>
             `,
             p3: `
@@ -436,10 +436,10 @@
                 <p>当您的 Apple ID 无法绑定海外信用卡，或需要给中国大陆区 Apple ID 充值购买 App 与云空间时，电子礼品卡是最安全零风险的选择。</p>
                 <h4>兑换 3 步曲：</h4>
                 <p>1. 确认您的 Apple ID 所属国家/地区（必须与购买的礼品卡地区一致，国区卡只能充国区账号）。</p>
-                <p>2. 在 ANTNUM 蚂蚁数字下单后，订单页面将秒速显示 16 位电子兑换码。</p>
+                <p>2. 在 ANTNUM 下单后，订单页面将秒速显示 16 位电子兑换码。</p>
                 <p>3. 打开手机 App Store &rarr; 点击右上角头像 &rarr; 选择“兑换充值卡或代码” &rarr; 输入卡密即可秒到账。</p>
                 <div class="article-cta">
-                    <strong>自动发卡：</strong><a href="https://www.antnum.com" target="_blank" style="color:#ea580c;font-weight:700;">前往 ANTNUM 蚂蚁数字选购各区 Apple 礼品卡 &rarr;</a>
+                    <strong>自动发卡：</strong><a href="https://www.antnum.com" target="_blank" style="color:#ea580c;font-weight:700;">前往 ANTNUM 选购各区 Apple 礼品卡 &rarr;</a>
                 </div>
             `
         };
