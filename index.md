@@ -341,13 +341,13 @@
                 <p>点击下方文章卡片即可在线阅读完整实操步骤（持续更新中）。</p>
             </div>
             <div class="post-list">
-                <!-- 文章 1 -->
-                <article class="post-card" onclick="showPost('p1')">
-                    <div class="post-meta"><span class="post-cat">热门游戏</span>2026-12-08 · 适配台湾 / 香港 / 新马地区</div>
-                    <h3>《燕云十六声》与《第五人格》国服海外怎么储值？安全直充完整操作教程</h3>
-                    <p>人在海外玩国服《燕云十六声》和《第五人格》，没有大陆微信/支付宝怎么氪金买外观和回声？本文详解官方 UID/角色编号直充步骤与防黑卡注意事项...</p>
-                    <span class="post-link">点击阅读全文 &rarr;</span>
-                </article>
+<!-- 文章 1 -->
+<article class="antnum-douyin-review.html" onclick="showPost('p2')">
+  <div class="post-meta"><span class="post-cat">热门充值</span>2026-12-09 · 适配台湾 / 香港 / 新马地区</div>
+  <h3>AntNum抖音充值实测：海外给抖币充值的真实体验</h3>
+  <p>人在海外想给抖音账号充值抖币，没有国内支付渠道该怎么操作？本文实测 AntNum 抖音充值流程，讲解下单、到账时效以及充值前后需要留意的风险事项…</p>
+  <span class="post-link">点击阅读全文 &rarr;</span>
+</article>
 
                 <!-- 文章 2 -->
                 <article class="post-card" onclick="showPost('p2')">
