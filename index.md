@@ -341,6 +341,14 @@
                 <p>点击下方文章卡片即可在线阅读完整实操步骤（持续更新中）。</p>
             </div>
             <div class="post-list">
+           <!-- 新文章 2026-12-11 -->
+                <article class="post-card">
+                    <div class="post-meta"><span class="post-cat">赛事充值攻略</span>2026-12-11 · 抖音嘉年华 / 地区赛 / 总结赛</div>
+                    <h3>抖音嘉年华总结赛充值攻略：海外用 AntNum 提前备好抖币</h3>
+                    <p>总结赛开播前该做哪些充值准备？本文用时间线梳理海外用户从查账号 ID、选面额到下单到账的完整节奏，并附常见问题解答，助你赛事期间送礼不慌乱。</p>
+                    <a class="read-more" href="douyin-carnival-antnum.html">点击阅读全文 &rarr;</a>
+                </article>
+
            <!-- 文章 1 -->
                 <article class="post-card">
   <div class="post-meta">
