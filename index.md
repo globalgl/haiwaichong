@@ -260,7 +260,7 @@
                 <a href="#guides">实战攻略</a>
                 <a href="#safety">防骗指南</a>
                 <!-- 提示：请将下方 href 替换为你 ANTNUM 充值平台的实际官网域名 -->
-                <a href="https://www.antnum.com" target="_blank" rel="noopener" class="btn-nav">进入蚂蚁充值官网 &rarr;</a>
+                <a href="https://www.antnum.com" target="_blank" rel="noopener" class="btn-nav">进入海外充值官网 &rarr;</a>
             </nav>
         </div>
     </header>
@@ -277,7 +277,7 @@
             <h1>海外跨境充值实用教程与安全直充指南</h1>
             <p>专为海外华人、留学生及国际玩家整理的国服 App 与热门游戏储值攻略合集。涵盖抖音、小红书、虎牙、第五人格、燕云十六声、Bigo Live 及 Apple 礼品卡安全直充操作与优惠活动。</p>
             <div class="hero-actions">
-                <a href="https://www.antnum.com" target="_blank" rel="noopener" class="btn-main">前往 ANTNUM 蚂蚁充值直充</a>
+                <a href="https://www.antnum.com" target="_blank" rel="noopener" class="btn-main">前往 ANTNUM 海外充值直充</a>
                 <a href="#guides" class="btn-sub">查看最新储值教程</a>
             </div>
         </div>
@@ -405,7 +405,7 @@
                 </div>
                 <div class="trust-box">
                     <h4>3. 认准 24 小时自动发货与正规售后</h4>
-                    <p>选择像 <strong>ANTNUM 蚂蚁充值</strong> 这类支持多国本地支付通道、订单实时追踪与全天候客服响应的成熟平台。</p>
+                    <p>选择像 <strong>ANTNUM 海外充值</strong> 这类支持多国本地支付通道、订单实时追踪与全天候客服响应的成熟平台。</p>
                 </div>
             </div>
         </div>
@@ -414,7 +414,7 @@
     <!-- 页脚 -->
     <footer>
         <div class="container">
-            <p>&copy; 2026 ANTNUM 蚂蚁充值海外充值指南 · 适配台湾、香港、新加坡、马来西亚各地华人 · <a href="https://www.antnum.com" target="_blank" rel="noopener">访问蚂蚁充值官网</a></p>
+            <p>&copy; 2026 ANTNUM 海外充值指南 · 适配台湾、香港、新加坡、马来西亚各地华人 · <a href="https://www.antnum.com" target="_blank" rel="noopener">访问海外充值官网</a></p>
         </div>
     </footer>
 
