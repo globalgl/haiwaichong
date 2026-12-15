@@ -4,3 +4,4 @@
 ## 最新攻略
 
 - [抖音嘉年华总结赛充值攻略：海外用 AntNum 提前备好抖币（含时间线与常见问题）](douyin-carnival-antnum.html)（2026-12-11）
+- [海外给抖音充值总失败？按错误场景排查的一份排障笔记](douyin-recharge-troubleshooting.html)（2026-12-15）
