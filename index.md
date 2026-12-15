@@ -341,6 +341,14 @@
                 <p>点击下方文章卡片即可在线阅读完整实操步骤（持续更新中）。</p>
             </div>
             <div class="post-list">
+           <!-- 新文章 2026-12-15 -->
+                <article class="post-card">
+                    <div class="post-meta"><span class="post-cat">充值排障</span>2026-12-15 · 海外抖音 / 充值失败 / 到账异常</div>
+                    <h3>海外给抖音充值总失败？按错误场景排查的一份排障笔记</h3>
+                    <p>充值失败不一定是被骗，可能是账号信息、区服、支付通道或风控设置导致。本文按常见报错场景逐一拆解，给出可以逐项核对的排查顺序，帮海外用户定位问题而不是盲目重试。</p>
+                    <a class="read-more" href="douyin-recharge-troubleshooting.html">点击阅读全文 &rarr;</a>
+                </article>
+
            <!-- 新文章 2026-12-11 -->
                 <article class="post-card">
                     <div class="post-meta"><span class="post-cat">赛事充值攻略</span>2026-12-11 · 抖音嘉年华 / 地区赛 / 总结赛</div>
