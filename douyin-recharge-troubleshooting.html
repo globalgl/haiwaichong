@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>海外给抖音充值总失败？按错误场景排查的一份排障笔记</title>
+<meta name="description" content="面向海外用户的抖音充值排障文档：区分抖音与 TikTok 账号体系，梳理信用卡拒付、App Store 跨区、UID 填错三类高频失败场景，附核对表。">
+<style>
+  :root{--bg:#eef1f4;--panel:#ffffff;--ink:#1f2933;--muted:#617080;--line:#d8dee4;--amber:#b45309;--amberbg:#fff7e6;--red:#b91c1c;--green:#15803d;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.85 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px 80px}
+  header{background:#1f2933;color:#fff;padding:38px 0 32px;margin-bottom:28px}
+  header .wrap{padding-bottom:0}
+  .kicker{font:12px/1 var(--mono);letter-spacing:.14em;color:#9fb0c0;text-transform:uppercase}
+  h1{font-size:27px;line-height:1.4;margin:14px 0 10px;font-weight:700}
+  .lede{color:#c8d2dc;margin:0;font-size:14px}
+  .docbar{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;font:12px/1.6 var(--mono)}
+  .docbar span{background:#2c3947;border:1px solid #3d4b5a;padding:5px 10px;border-radius:4px;color:#cbd6e0}
+  section{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px 26px;margin:18px 0}
+  h2{font-size:19px;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid var(--ink);display:flex;align-items:center;gap:10px}
+  h2 .num{font:13px/1 var(--mono);background:var(--ink);color:#fff;padding:5px 8px;border-radius:4px}
+  h3{font-size:16px;margin:20px 0 8px;color:#243040}
+  p{margin:10px 0}
+  .warn{background:var(--amberbg);border-left:4px solid var(--amber);padding:12px 16px;border-radius:0 6px 6px 0;margin:14px 0;color:#7c3d06}
+  .bad{background:#fef2f2;border-left:4px solid var(--red);padding:12px 16px;border-radius:0 6px 6px 0;margin:14px 0;color:#991b1b}
+  .good{background:#f0fdf4;border-left:4px solid var(--green);padding:12px 16px;border-radius:0 6px 6px 0;margin:14px 0;color:#166534}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:#f4f6f8;font-weight:600}
+  code{font:13px/1.4 var(--mono);background:#eef1f4;padding:1px 6px;border-radius:3px}
+  ul{margin:10px 0;padding-left:22px}
+  li{margin:7px 0}
+  .check li{list-style:none;position:relative;padding-left:28px}
+  .check li:before{content:"☐";position:absolute;left:0;font-size:17px;color:var(--amber)}
+  .note{font-size:13px;color:var(--muted)}
+  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:30px}
+  a{color:#0b5fa5}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker">Troubleshooting Note · Overseas Users</div>
+    <h1>海外给抖音充值总失败？按错误场景排查的一份排障笔记</h1>
+    <p class="lede">这不是充值教程，也不推荐任何渠道。它只做一件事：把海外用户最常卡住的几个点拆开，告诉你先查哪一项。</p>
+    <div class="docbar"><span>适用：身处海外</span><span>场景：大陆版抖音 App</span><span>更新：2026-12</span></div>
+  </div>
+</header>
+<div class="wrap">
+
+<section>
+  <h2><span class="num">00</span>先分清：你要充的是"抖音"还是"TikTok"</h2>
+  <p>排障之前要先确认这件事，因为它是很多失败的根因。大陆版<strong>抖音</strong>和海外版 <strong>TikTok</strong> 是两套完全独立的账号与支付体系，数据不互通：</p>
+  <table>
+    <tr><th>项目</th><th>大陆版抖音</th><th>TikTok</th></tr>
+    <tr><td>账号标识</td><td>纯数字抖音号（UID）</td><td>用户名 / 邮箱 / 手机号</td></tr>
+    <tr><td>虚拟币</td><td>抖币（钻石）</td><td>Coins / Gems</td></tr>
+    <tr><td>常见支付</td><td>支付宝、微信、境内银行卡</td><td>Apple / Google 内购、当地卡</td></tr>
+  </table>
+  <div class="bad">把 TikTok 的账号信息填进大陆版抖音的充值框，或反过来，一定不到账。先确认你要充的 App 图标是哪一个。</div>
+</section>
+
+<section>
+  <h2><span class="num">01</span>卡点一：海外信用卡被风控拒付</h2>
+  <p>最常见的现象是"付款时就失败"或"扣款后又退回"。原因通常不在充值平台，而在发卡行：</p>
+  <ul>
+    <li><strong>跨境交易开关没开</strong>：不少卡默认关闭境外线上交易，需要 App 或客服开启。</li>
+    <li><strong>3D Secure 验证中断</strong>：弹窗验证没完成，交易会被自动撤销。</li>
+    <li><strong>风控误判</strong>：虚拟币充值属于高频风控类别，异地、异币种、大额都可能被临时拦截。</li>
+  </ul>
+  <div class="warn"><strong>排查顺序：</strong>先小额试一笔 → 看是否触发银行短信/验证 → 确认卡支持境外线上支付 → 再决定是否继续。不要连续多次重试大额，容易触发更严格的风控。</div>
+</section>
+
+<section>
+  <h2><span class="num">02</span>卡点二：App Store 外区账号跨区限制</h2>
+  <p>如果你走的是 iOS 内购，苹果的扣除规则是"App 内购买跟随 Apple ID 所属区"，跟人物理位置无关：</p>
+  <ul>
+    <li>港区 / 美区 Apple ID 只能在对应商店完成内购，余额和购买记录不跨区。</li>
+    <li>用大陆区 Apple ID 但人在海外，仍可能因为账单地址、IP 与区服不符被拒。</li>
+    <li>切换 Apple ID 区服需要该区有效支付方式，临时切换往往失败。</li>
+  </ul>
+  <div class="warn">内购失败时先看 App Store 登录的是哪个区，而不是急着换充值渠道。跨区问题是苹果侧的账户规则，换平台解决不了。</div>
+</section>
+
+<section>
+  <h2><span class="num">03</span>卡点三：抖音号（UID）填错</h2>
+  <p>这是"付款成功但没到账"的首要原因。要点：</p>
+  <ul>
+    <li>要填的是<strong>纯数字的抖音号</strong>，不是昵称，不是手机号，也不是主页链接。</li>
+    <li>位置在：抖音 App → 我 → 头像下方"抖音号"，点一下可复制。</li>
+    <li>复制后逐位核对，尤其首尾数字，差一位就到别人账上或不到账。</li>
+  </ul>
+  <div class="good">填写前先复制到备忘录看一遍，确认没有多余空格或中文字符，再粘贴提交。</div>
+</section>
+
+<section>
+  <h2><span class="num">04</span>常见失败场景与核对表</h2>
+  <table>
+    <tr><th>你看到的现象</th><th>最可能的原因</th><th>先做的核对动作</th></tr>
+    <tr><td>点支付立刻失败</td><td>卡未开境外线上交易 / 风控拦截</td><td>换小额测试，确认银行验证流程</td></tr>
+    <tr><td>扣款成功但被退回</td><td>发卡行事后风控撤销</td><td>查银行通知，联系发卡行解除</td></tr>
+    <tr><td>iOS 内购一直转圈或报错</td><td>Apple ID 区服与账单不符</td><td>确认 App Store 登录区服</td></tr>
+    <tr><td>显示成功但余额没变</td><td>UID 填错 / 账号体系混淆</td><td>核对纯数字 UID，确认是抖音不是 TikTok</td></tr>
+    <tr><td>到账延迟很久</td><td>渠道处理中 / 高峰期</td><td>保留订单号，按订单页状态查询</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">05</span>充值前的核对清单</h2>
+  <ul class="check">
+    <li>确认使用的是大陆版抖音 App，不是 TikTok</li>
+    <li>复制并逐位核对<strong>纯数字抖音号</strong>，不含昵称和空格</li>
+    <li>确认支付卡已开启境外线上交易，可接收验证短信</li>
+    <li>先在 App Store 核对 Apple ID 区服（若走内购）</li>
+    <li>先小额测试到账，再决定是否继续</li>
+    <li>任何渠道都<strong>不需要你的账号登录密码</strong>，索要密码的一律停止</li>
+    <li>保留订单号与支付凭证，便于后续查询</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="num">06</span>关于渠道选择</h2>
+  <p>如果境内卡和 App Store 内购都走不通，海外用户通常会找支持境外支付、按海外结算的第三方渠道作为补充。<a href="https://www.antnum.com/">AntNum</a> 属于这类面向海外用户的数字充值平台，提供<a href="https://www.antnum.com/goods/info/douyin">抖音充值</a>入口，可作为对比选项之一自行判断。这里只说明它是其中一种选择，不对任何渠道做推荐或背书。</p>
+  <p class="note">选择任何渠道，判断标准都一样：是否只要 UID 不要密码、是否有清晰订单记录、是否有可核实的售后入口。价格只是其中一项，不是唯一一项。</p>
+</section>
+
+<footer>本笔记只做问题排查参考，不涉及任何交易承诺。政策与规则可能变化，请以各平台实时说明为准。</footer>
+</div>
+</body>
+</html>
