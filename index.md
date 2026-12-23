@@ -341,6 +341,14 @@
                 <p>点击下方文章卡片即可在线阅读完整实操步骤（持续更新中）。</p>
             </div>
             <div class="post-list">
+           <!-- 新文章 2026-12-23 -->
+                <article class="post-card">
+                    <div class="post-meta"><span class="post-cat">账号核对速查</span>2026-12-23 · 抖音 / 快手 / 小红书 / 克拉克拉</div>
+                    <h3>国内主流平台海外直充账号核对速查表（抖音 / 快手 / 小红书 / 克拉克拉）</h3>
+                    <p>把 4 个大陆主流平台的 App 防混淆名称、虚拟货币、纯数字 ID 查找路径与常见充值失败原因放进一张表，附免密安全自查清单，下单前两分钟核对一次。</p>
+                    <a class="read-more" href="overseas-direct-topup-id-check-table.html">点击阅读全文 &rarr;</a>
+                </article>
+
            <!-- 新文章 2026-12-15 -->
                 <article class="post-card">
                     <div class="post-meta"><span class="post-cat">充值排障</span>2026-12-15 · 海外抖音 / 充值失败 / 到账异常</div>
