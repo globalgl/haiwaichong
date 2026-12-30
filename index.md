@@ -341,6 +341,13 @@
                 <p>点击下方文章卡片即可在线阅读完整实操步骤（持续更新中）。</p>
             </div>
             <div class="post-list">
+           <!-- 新文章 2026-12-30 -->
+                <article class="post-card">
+                    <div class="post-meta"><span class="post-cat">绝区零 / 国服游戏</span>2026-12-30 · 绝区零充值 / 菲林 / AntNum</div>
+                    <h3>绝区零充值：海外卡在「登录代充」这步时，先把 4 件事捋清楚</h3>
+                    <p>国服与国际服怎么分、商品页为什么需要手机验证码、档位和币种怎么核对，以及到账前后别顶号的注意事项，按 1、2、3、4 顺序讲清。</p>
+                    <a class="read-more" href="zenless-zone-zero-antnum-zh.html">点击阅读全文 &rarr;</a>
+                </article>
            <!-- 新文章 2026-12-23 -->
                 <article class="post-card">
                     <div class="post-meta"><span class="post-cat">账号核对速查</span>2026-12-23 · 抖音 / 快手 / 小红书 / 克拉克拉</div>
